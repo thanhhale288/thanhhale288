@@ -1,4 +1,5 @@
-<svg
+
+      <svg
         width="350"
         height="165"
         viewBox="0 0 350 165"
@@ -120,7 +121,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="155.92"
+          width="156.96"
           height="8"
           fill="#3572A5"
         />
@@ -128,9 +129,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="155.92"
+          x="156.96"
           y="0"
-          width="46.91"
+          width="62.26"
           height="8"
           fill="#3178c6"
         />
@@ -138,9 +139,19 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="202.82999999999998"
+          x="219.22"
           y="0"
-          width="45.17"
+          width="36.8"
+          height="8"
+          fill="#e34c26"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="256.02"
+          y="0"
+          width="27.11"
           height="8"
           fill="#f1e05a"
         />
@@ -148,21 +159,11 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="248"
+          x="283.13"
           y="0"
-          width="31.34"
+          width="16.88"
           height="8"
           fill="#00B4AB"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="279.34"
-          y="0"
-          width="20.67"
-          height="8"
-          fill="#e34c26"
         />
       
 
@@ -171,35 +172,35 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 51.97%
+        Python 52.32%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 15.64%
+        TypeScript 20.75%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 15.06%
+        HTML 12.27%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart 10.45%
+        JavaScript 9.04%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 6.89%
+        Dart 5.63%
       </text>
     </g>
   </g></g>
