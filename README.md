@@ -2,7 +2,7 @@
 
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Ha+Le+%F0%9F%91%8B;AI+%2F+Data+Engineer+Intern;Building+ML+models+%26+data+pipelines)](https://git.io/typing-svg)
 
-  <h3>AI / Data Engineer Intern @ BkFintech Institute | IT Student @ NEU</h3>
+  <h3>AI Engineer Intern @ BK Fintech Lab | Vingroup Applied AI Talent Program @ VinUniversity | IT Student @ NEU</h3>
 
   <br>
   <p>
@@ -15,10 +15,11 @@
 
 ### About Me
 
-* **Current Focus:** Building **Time-Series ML models**, **ETL Pipelines**, and **RAG-based AI applications**.
-* **Learning Next:** Advanced **MLOps**, **Distributed Data Processing**, and **Cloud Architecture**.
-* **Collaborations:** Open to discussions on **AI/ML Solutions**, **Data Engineering**, and **Fintech Innovations**.
+* **Now:** AI Engineer Intern at BK Fintech Lab, working on Data Economy research: building economic indices and time-series forecasting.
+* **Studying:** Vingroup Applied AI Talent Program @ VinUniversity, focusing on AI infrastructure and production AI systems.
+* **Built:** RAG apps with FastAPI + Qdrant, and an AI agent for marketplace fee diagnosis (VinUni hackathon).
 
+  
 <br>
 
 ### Connect with Me
@@ -53,7 +54,6 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </div>
 
 **AI / ML**
@@ -66,7 +66,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Qdrant-DC2626?style=for-the-badge&logo=qdrant&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
 </div>
 
 **Tools**
@@ -87,14 +86,6 @@
 
 ---
 
-### Fun Fact: Commit Snake
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake.svg"/>
-    <img alt="github contribution snake" src="./profile/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
