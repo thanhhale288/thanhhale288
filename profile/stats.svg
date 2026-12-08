@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Hela's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits in 2026 : 3, Total PRs: 136, Total Issues: 1, Contributed to (last year): 5</desc>
+        <title id="titleId">Thanh Ha Le's GitHub Stats, Rank: A+</title>
+        <desc id="descId">Total Stars Earned: 3, Total Commits in 2026 : 3, Total PRs: 137, Total Issues: 1, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -67,7 +67,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 124.89717992410469;
+        stroke-dashoffset: 124.88350774074127;
       }
     }
   
@@ -120,7 +120,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Hela's GitHub Stats</text>
+      >Thanh Ha Le's GitHub Stats</text>
     </g>
       </g>
     
@@ -175,7 +175,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >355</text>
+      >356</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -190,7 +190,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >136</text>
+      >137</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
